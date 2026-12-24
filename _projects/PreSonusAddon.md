@@ -1,4 +1,5 @@
 ---
+last_modified_at: 2026-12-24
 layout: post
 title: "PreSonus Mixer Add-on"
 description: "Control a PreSonus StudioLive mixer from Home Assistant"

@@ -1,4 +1,5 @@
 ---
+last_modified_at: 2026-12-24
 layout: post
 title: "Illumination Engine"
 description: "Build and code-quality tooling for a C++ game engine"

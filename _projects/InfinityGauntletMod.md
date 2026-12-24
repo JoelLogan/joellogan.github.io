@@ -1,4 +1,5 @@
 ---
+last_modified_at: 2026-12-24
 layout: post
 title: "Infinity Gauntlet Mod"
 description: "A Fabric Minecraft mod that adds the Infinity Gauntlet"

@@ -1,4 +1,5 @@
 ---
+last_modified_at: 2026-12-24
 layout: post
 title: "Arts and Culture @ BJU"
 description: "A campus mobile app for iOS and Android"
