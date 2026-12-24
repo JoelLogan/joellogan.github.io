@@ -1,46 +1,23 @@
 ---
-title:
+title: Projects
 layout: default
 permalink: /projects/
 published: true
 ---
 
-*(I haven't finished adding all of my projects yet... WIP)*
-
 <div class="ProjectContainer">
-
-	<div class="gallery">
-
-
-  {% for project in site.projects %}
-
-  {% if project.redirect %}
-  <div class="projectTile">
-          <a href="{{ project.redirect }}" target="_blank">
-          <span>
-              <h2>{{ project.title }}</h2>
-              <br/>
-              <p>{{ project.description }}</p>
-          </span>
-          </a>
-  </div>
-
-  {% else %}
-
-  <div class="projectTile">
-          <a href="{{ project.url | prepend: site.baseurl | prepend: site.url }}">
-          <span>
-              <h2>{{ project.title }}</h2>
-              <br/>
-              <p>{{ project.description }}</p>
-          </span>
-          </a>
-  </div>
-
-  {% endif %}
-
-  {% endfor %}
-
-	</div>
-
+{%- assign categories = "Software|Research|Robotics, AV & Media|Minecraft Mods & Plugins|AI-Assisted Experiments" | split: "|" -%}
+{%- for category in categories %}
+<h2 class="category">{{ category | escape }}</h2>
+<div class="gallery">
+{%- assign items = site.projects | where: "category", category | sort: "weight" -%}
+{%- for project in items %}
+<div class="projectTile">
+<a href="{{ project.url | relative_url }}">
+<span><h2>{{ project.title }}</h2><p>{{ project.description }}</p></span>
+</a>
+</div>
+{%- endfor %}
+</div>
+{%- endfor %}
 </div>

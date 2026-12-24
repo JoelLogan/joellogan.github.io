@@ -2,9 +2,19 @@
 layout: default
 ---
 <h1 class="post-headline">{{page.title}}</h1>
+{% if page.period %}
+<p class="meta"><small>{{ page.period }}{% if page.tech %} &middot; {{ page.tech }}{% endif %}</small></p>
+{% elsif page.date %}
 <p class="meta"><small>{{page.date | date: '%B %d, %Y'}}</small></p>
+{% endif %}
 
 {{content}}
+
+{% if page.links %}
+<p>
+{% for link in page.links %}<a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}
+</p>
+{% endif %}
 
 <!-- Comments only for posts -->
 {% if page.path contains '_posts' %}
