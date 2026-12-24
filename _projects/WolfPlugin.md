@@ -1,4 +1,5 @@
 ---
+last_modified_at: 2026-12-24
 layout: post
 title: "Wolf Plugin"
 description: "A hunt-and-survive game mode made for NeonHunterYT"

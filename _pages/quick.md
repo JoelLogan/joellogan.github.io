@@ -2,6 +2,7 @@
 title: Quick...
 layout: default
 permalink: quick.html
+sitemap: false
 ---
 
 <p align="center">
