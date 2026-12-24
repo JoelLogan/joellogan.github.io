@@ -1,4 +1,9 @@
 /* Project Page */
+.category {
+  font-size: 1.2rem;
+  margin: 2.5rem 0 1rem;
+}
+
 .ProjectContainer {
   max-width: 800px;
   margin: 0 auto;
@@ -108,7 +113,7 @@
 @supports (display: grid) {
   .gallery {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
     grid-gap: 2rem;
   }
 

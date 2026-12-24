@@ -41,8 +41,6 @@ collections:
   projects:
     output: true
     permalink: /projects/:name/
-    order:
-      - InfinityGauntletMod.md
 
 sass:
   sass_dir: /assets/css/_sass
