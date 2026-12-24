@@ -8,7 +8,7 @@ period: "Spring 2026 – Present"
 tech: "AWS, XML, Adobe InDesign, scripting"
 ---
 
-I am the Technical and Web Operations Lead for the *Vintage*, the Bob Jones University yearbook.
+I am a Technical and Web Operations Lead for the *Vintage*, the Bob Jones University yearbook.
 
 - Maintain uptime and troubleshoot the AWS-hosted web platform
 - Maintain automated image ingestion scripts

@@ -14,3 +14,5 @@ links:
 An open-source game engine written in C++, targeting Linux and Windows.
 
 As a contributor, I set up GitHub Actions workflows that build the engine with both GCC and Clang, and added the project's code formatting and static analysis configuration.
+
+I also built Doxygen documentation and tested the project on old hardware to ensure compatibility.
